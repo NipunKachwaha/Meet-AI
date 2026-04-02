@@ -1,11 +1,8 @@
 # Meet AI
 
 <div align="center">
-
-[![Next.js](https://img.shields.io/badge/Next.js-15.3.2-black?style=flat-square&logo=next.js)](https://nextjs.org/)
-[![React](https://img.shields.io/badge/React-19-blue?style=flat-square&logo=react)](https://react.dev/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?style=flat-square&logo=typescript)](https://www.typescriptlang.org/)
-[![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)]()
+  
+<img src="https://skillicons.dev/icons?i=nextjs,react,tailwindcss,typescript" />
 
 **AI-powered video call application with real-time agents, automatic meeting summaries, and post-call intelligence.**
 
@@ -489,7 +486,7 @@ Before you begin, ensure you have the following installed:
 1. **Clone the repository**
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/NipunKachwaha/Meet-AI.git
 cd next15-meet-ai
 ```
 
